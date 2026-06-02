@@ -119,7 +119,7 @@ const projectsData = [
     image: portfolioImage,
     gallery: [portfolioImage],
     github: 'https://github.com/Sakshi-23G',
-    live: 'https://github.com/Sakshi-23G',
+    live: 'https://portfolio-drab-seven-88.vercel.app/',
     badges: ['UX Research', 'UI Design', 'Performance Tuning'],
     highlights: [
       'Optimized Vite bundle sizing for 95+ Lighthouse performance marks',
